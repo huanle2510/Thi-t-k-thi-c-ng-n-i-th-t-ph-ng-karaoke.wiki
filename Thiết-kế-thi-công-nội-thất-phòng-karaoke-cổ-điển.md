@@ -18,3 +18,5 @@ Với kinh nghiệm hơn 7 năm năm trong lĩnh vực thiết kế, thi công n
 **Km17 – QL5 – Hồng Thái – Lạc Hồng – Văn Lâm – Hưng Yên.**
 
 **0869 89 89 88 (Call, SMS, Zalo)**
+
+Xem thêm : [Siêu lợi nhuận từ kinh doanh phòng karaoke](https://lamphonghat.com/sieu-loi-nhuan-tu-viec-kinh-doanh-quan-karaoke-vao-luc-nay/)
